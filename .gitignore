@@ -1,0 +1,10 @@
+# IDE - JetBrains
+.idea/
+
+# IDE - Qodo
+.qodo/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
