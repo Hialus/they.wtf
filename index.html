@@ -1,9 +1,140 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Use they/them</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>No he/she</title>
+    <meta name="title" content="No he/she"/>
+    <meta name="description" content="If you don't know someone's pronouns, don't guess. Use they/them."/>
+    <!-- opengraph/facebook -->
+    <meta property="og:type" content="website"/>
+    <meta property="og:url" content="https://they.wtf/"/>
+    <meta property="og:title" content="No he/she"/>
+    <meta
+            property="og:description"
+            content="If you don't know someone's pronouns, don't guess. Use they/them."
+    />
+    <!--<meta property="og:image" content="https://nohello.net/img/XzfE_FYNGc-500.webp"/>-->
+    <!-- twitter -->
+    <meta property="twitter:card" content="summary"/>
+    <meta property="twitter:url" content="https://they.wtf/"/>
+    <meta property="twitter:title" content="No he/she"/>
+    <meta
+            property="twitter:description"
+            content="If you don't know someone's pronouns, don't guess. Use they/them."
+    />
+    <!--<meta property="twitter:image" content="https://nohello.net/img/XzfE_FYNGc-500.webp"/>-->
+    <style>
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            line-height: 1.8;
+            color: #2c3e50;
+            background: #ffffff;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 60px 30px;
+            font-size: 18px;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            font-weight: 700;
+            margin-bottom: 0.3em;
+            color: #2c3e50;
+        }
+
+        h1 > del {
+            color: inherit;
+            text-decoration-line: line-through;
+            text-decoration-color: #e74c3c;
+            text-decoration-thickness: 8px;
+            text-decoration-skip-ink: none;
+            padding: 0 0.04em;
+        }
+
+        .subtitle {
+            font-size: 1.3em;
+            font-weight: 300;
+            margin-bottom: 1.5em;
+            color: #7f8c8d;
+        }
+
+        h2 {
+            font-size: 1.5em;
+            font-weight: 400;
+            margin-top: 2em;
+            margin-bottom: 0.5em;
+            color: #34495e;
+        }
+
+        p {
+            margin-bottom: 1.2em;
+        }
+
+        strong {
+            font-weight: 600;
+            color: #2c3e50;
+        }
+
+        .example {
+            margin: 1.5em 0;
+            padding-left: 1.5em;
+            border-left: 3px solid #ecf0f1;
+        }
+
+        .bad {
+            color: #7f8c8d;
+            margin-bottom: 0.5em;
+        }
+
+        .bad::before {
+            content: "❌ ";
+            margin-right: 0.3em;
+        }
+
+        .good {
+            color: #27ae60;
+        }
+
+        .good::before {
+            content: "✓ ";
+            margin-right: 0.3em;
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 40px 20px;
+                font-size: 16px;
+            }
+        }
+    </style>
 </head>
 <body>
-<h1>WIP</h1>
+<h1>No
+    <del>he/she</del>
+</h1>
+
+<p class="subtitle">When you don't know someone's pronouns, don't guess. Use
+    <strong>they/them</strong>
+    .
+</p>
+
+<h2>Why?</h2>
+
+<p>Using they/them when referring to someone of unknown gender is inclusive, respectful, and grammatically correct. It
+    avoids making assumptions and has been standard English for centuries.</p>
+
+<h2>Examples</h2>
+
+<div class="example">
+    <div class="bad">Someone forgot his phone in the meeting room.</div>
+    <div class="good">Someone forgot their phone in the meeting room.</div>
+</div>
+
+<div class="example">
+    <div class="bad">I've heard we get a new developer next week. We should introduce ourselves to him.</div>
+    <div class="good">I've heard we get a new developer next week. We should introduce ourselves to them.</div>
+</div>
 </body>
 </html>
