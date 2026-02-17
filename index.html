@@ -89,36 +89,65 @@
             border-bottom-color: #3498db;
         }
 
+        .examples-container {
+            display: flex;
+            flex-direction: column;
+            gap: 2em;
+        }
+
         .example {
-            margin: 1.5em 0;
-            padding-left: 1.5em;
-            border-left: 3px solid #ecf0f1;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5em;
+        }
+
+        .bad, .good {
+            padding: 1.5em 1.8em 1.5em 3.8em;
+            border-radius: 8px;
+            position: relative;
+            font-size: 0.95em;
+            line-height: 1.6;
+            display: flex;
+            align-items: center;
         }
 
         .bad {
-            color: #7f8c8d;
-            margin-bottom: 0.5em;
+            background: #fff5f5;
+            color: #991b1b;
         }
 
         .bad::before {
-            content: "❌ ";
-            margin-right: 0.3em;
+            content: "✕";
+            position: absolute;
+            left: 0.8em;
+            font-size: 1.8em;
+            color: #dc2626;
+            font-weight: 700;
+            line-height: 1;
         }
 
         .good {
-            color: #27ae60;
+            background: #f0fdf9;
+            color: #166534;
         }
 
         .good::before {
-            content: "✓ ";
-            margin-right: 0.3em;
-            font-weight: bold;
+            content: "✓";
+            position: absolute;
+            left: 0.8em;
+            font-size: 1.8em;
+            color: #16a34a;
+            font-weight: 700;
+            line-height: 1;
         }
 
         @media (max-width: 768px) {
             body {
                 padding: 40px 20px;
                 font-size: 16px;
+            }
+            .example {
+                grid-template-columns: 1fr;
             }
         }
     </style>
@@ -137,19 +166,21 @@
 
 <h2>Examples</h2>
 
-<div class="example">
-    <div class="bad">Someone forgot his phone in the meeting room.</div>
-    <div class="good">Someone forgot their phone in the meeting room.</div>
-</div>
+<div class="examples-container">
+    <div class="example">
+        <div class="bad">Someone forgot his phone in the meeting room.</div>
+        <div class="good">Someone forgot their phone in the meeting room.</div>
+    </div>
 
-<div class="example">
-    <div class="bad">I've heard we get a new developer next week. We should introduce ourselves to him.</div>
-    <div class="good">I've heard we get a new developer next week. We should introduce ourselves to them.</div>
-</div>
+    <div class="example">
+        <div class="bad">I've heard we get a new developer next week. We should introduce ourselves to him.</div>
+        <div class="good">I've heard we get a new developer next week. We should introduce ourselves to them.</div>
+    </div>
 
-<div class="example">
-    <div class="bad">Ask the new hire if he/she needs help setting up.</div>
-    <div class="good">Ask the new hire if they need help setting up.</div>
+    <div class="example">
+        <div class="bad">Ask the new hire if he/she needs help setting up.</div>
+        <div class="good">Ask the new hire if they need help setting up.</div>
+    </div>
 </div>
 
 <h2>Why it's important</h2>
@@ -165,7 +196,7 @@
 <p>Singular "they" appears in the works of Shakespeare, Jane Austen, and countless other writers throughout history. Modern style guides have embraced it too:</p>
 
 <ul>
-    <li> The <strong><a href="https://style.mla.org/using-singular-they/" target="_blank">Modern Language Association (MLA)</a></strong> endorses using singular "they"</li>
+    <li>The <strong><a href="https://style.mla.org/using-singular-they/" target="_blank">Modern Language Association (MLA)</a></strong> endorses using singular "they"</li>
     <li>The <strong><a href="https://apastyle.apa.org/style-grammar-guidelines/grammar/singular-they" target="_blank">American Psychological Association (APA)</a></strong> recommends using singular "they"</li>
     <li>The <strong><a href="https://www.oxfordlearnersdictionaries.com/us/definition/english/they" target="_blank">Oxford Dictionary</a></strong> recognizes it as grammatically correct</li>
     <li><strong><a href="https://www.merriam-webster.com/wordplay/word-of-the-year-2019-they" target="_blank">Merriam-Webster</a></strong> named "they" as Word of the Year in 2019</li>
